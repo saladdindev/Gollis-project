@@ -1,0 +1,80 @@
+.contact-section {
+  background: rgb(245, 252, 253);
+  padding: 40px 20px;
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left: 18px;
+  margin-right: 18px;
+  border-radius: 12px;
+}
+.image-holder {
+  flex: 1;
+  border-radius: 12px;
+  background-color: black;
+  background-image: url(images/02.jpg);
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-container {
+  flex: 1;
+  max-width: 600px;
+  width: 100%;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-container h2 {
+  color: inherit;
+  margin-bottom: 10px;
+  font-size: 28px;
+  text-align: center;
+  color: rgb(40, 179, 203);
+}
+
+.contact-container p {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #666;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 12px 15px;
+  border: 1px solid rgb(40, 179, 203);
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.contact-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.contact-form button {
+  padding: 12px;
+  border: solid 1px rgb(40, 179, 203);
+  background: rgb(245, 252, 253);
+  color: rgb(40, 179, 203);
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background-color: rgb(40, 179, 203);
+  color: white;
+}

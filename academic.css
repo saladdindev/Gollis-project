@@ -1,0 +1,292 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: poppins, montserrat;
+  background-color: rgb(236, 247, 249);
+  color: rgb(51, 51, 51);
+}
+.header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1000;
+  margin-left: 8px;
+  margin-right: 8px;
+  /* margin-bottom: 40px; */
+  height: 70px;
+  background-color: rgb(245, 252, 253);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 10px;
+  border-bottom: rgb(247, 242, 242) solid 3px;
+}
+
+.left {
+  display: flex;
+  justify-content: center;
+  width: 200px;
+  cursor: pointer;
+}
+.left p {
+  display: inline;
+  font-size: large;
+  font-weight: bold;
+  color: rgb(40, 179, 203);
+  padding-left: 20px;
+}
+
+.middle {
+  flex: 1;
+  margin-left: 70px;
+  margin-left: 30px;
+  max-width: 500px;
+}
+
+.middle a {
+  padding: 10px 10px;
+  text-decoration: none;
+  border-radius: 5px;
+  color: inherit;
+  font-weight: medium;
+}
+
+.middle a:hover {
+  border-bottom: rgb(40, 179, 203) solid 2px;
+}
+.right {
+  width: 210px;
+}
+
+.right a {
+  font-size: 13px;
+  text-decoration: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 5px;
+  background-color: rgb(40, 179, 203);
+  color: white;
+}
+
+.right .signup {
+  font-size: 15px;
+  text-decoration: none;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border-radius: 5px;
+  background-color: white;
+  color: inherit;
+}
+
+/* faculties styling */
+
+.faculty-section {
+  margin-top: 40px;
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  flex-wrap: wrap; /* makes it responsive */
+  background-color: rgb(245, 252, 253);
+  margin-left: 18px;
+  margin-right: 18px;
+  border-radius: 10px;
+}
+
+.faculty-card {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.faculty-card:hover {
+  transform: translateY(-5px);
+}
+
+.faculty-icon {
+  height: 40px;
+  color: rgb(40, 179, 203);
+  margin-bottom: 15px;
+}
+.faculty-card h3 {
+  color: rgb(40, 179, 203);
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.faculty-card p {
+  font-size: 0.95rem;
+  color: #555;
+}
+.faculty-title {
+  display: block;
+  margin-top: 80px;
+  margin-bottom: 7px;
+  font-size: 22px;
+  color: rgb(40, 179, 203);
+}
+.faculty-title h3:after {
+  content: "↓	";
+  margin-left: 5px;
+  color: rgb(40, 179, 203);
+}
+
+/* blog post section */
+/* blog post style */
+.blog-container {
+  max-width: 1200px;
+  margin-left: 18px;
+  margin-right: 18px;
+  background-color: rgb(245, 252, 253);
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.blog-container h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: rgb(40, 179, 203);
+  margin-bottom: 20px;
+}
+
+.blog-grid {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.blog-card {
+  background: #fafafa;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 280px;
+}
+
+.blog-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  display: block;
+}
+
+.blog-card-content {
+  padding: 10px 12px;
+}
+
+.blog-card-content h3 {
+  font-size: 1rem;
+  margin: 6px 0;
+  color: rgb(40, 179, 203);
+  line-height: 1.2;
+}
+
+.meta {
+  font-size: 0.75rem;
+  color: #888;
+  margin-bottom: 6px;
+}
+
+.blog-card-content p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 6px 0 10px;
+}
+
+.btn {
+  display: inline-block;
+  background: white;
+  border: rgb(40, 179, 203) solid 1px;
+  color: rgb(40, 179, 203);
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  border-radius: 3px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: rgb(40, 179, 203);
+  color: white;
+}
+
+/* footer section */
+
+.footer__container {
+  margin-top: 40px;
+  background-color: rgb(245, 252, 253);
+  /* border-top: 2px solid #e0e0e0; */
+  padding: 100px;
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-left: 18px;
+  margin-right: 18px;
+  border-radius: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.social-media a {
+  display: flex;
+  text-decoration: none;
+  color: inherit;
+  align-items: center;
+}
+.social-media a:hover {
+  color: rgb(40, 179, 203);
+}
+.social-media h3,
+.Resources h3,
+.quick-links h3 {
+  color: rgb(40, 179, 203);
+}
+
+.social-media i {
+  padding-left: 7px;
+}
+.Resources p {
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  margin-top: 3px;
+}
+
+.quick-links a {
+  color: inherit;
+  display: block;
+  text-decoration: none;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  margin-top: 3px;
+}
+.logo-container img {
+  width: 50px;
+}
+.logo-container p {
+  margin-top: 5px;
+  width: 300px;
+}
+.logo-container button {
+  background-color: rgb(40, 179, 203);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  margin-top: 15px;
+  cursor: pointer;
+}
